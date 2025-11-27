@@ -1,5 +1,11 @@
 <img src="assets/banner.png" alt="Alt Text">
 
+<div align="center">
+
+### 🌐 [**Voir mon Portfolio**](https://lbarreteau.github.io/lbarreteau/) 🌐
+
+</div>
+
 ## À propos de moi
 
 👨‍💻En tant qu'étudiant en informatique, j'ai developpé une passion pour les technologies embarquées et la cybersécurité. Mon aspiration est de devenir un consultant en sécurité informatique et de jouer un rôle actif dans la défense des données numériques contre les menaces en constante évolution. Mon objectif est d'harmoniser ma passion pour la technologie avec mon désir de contribuer à rendre le monde numérique plus sécurisé.
